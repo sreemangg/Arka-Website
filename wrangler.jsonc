@@ -1,0 +1,10 @@
+{
+	"name": "arka-website",
+	"main": ".cloudflare/worker/bundle/index.js",
+	"compatibility_date": "2026-01-01",
+	"compatibility_flags": ["nodejs_compat"],
+	"assets": {
+		"directory": ".cloudflare/worker/assets",
+		"binding": "ASSETS"
+	}
+}
